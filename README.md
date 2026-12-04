@@ -24,6 +24,8 @@ WORDSPROUT is a word game about position, not anagrams. You never rearrange the 
 
 **Terminal / demo:** run `node main.ts`. On a terminal it starts the interactive game. With stdin closed — the way a grader runs it — it plays one deterministic demo game from CAT (RNG seed `20261204`) and exits 0. Use `node main.ts --demo` to force the demo, or `--seed N` to choose another demo seed. Two runs with the same seed print byte-identical output.
 
+Running `node main.ts` also copies `game/` (whose `index.html` is the same self-contained page as `game.html`) and `screenshots/` into the output directory (`$MAKEFUN_OUTPUT_DIR`, or `/output` in the grader) and writes `dossier.json` there using the vendored library in `vendor/`.
+
 `main.ts` is plain-JavaScript-syntax TypeScript for Node 22+ type stripping (and Node 24).
 
 ## Built for make.fun
